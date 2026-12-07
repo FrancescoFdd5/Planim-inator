@@ -13,6 +13,10 @@ Funziona nel browser, anche offline, senza installare niente e senza creare acco
 ![Funziona offline](https://img.shields.io/badge/funziona-offline-brightgreen.svg)
 ![Lingua: italiano](https://img.shields.io/badge/lingua-italiano-informational.svg)
 
+### [▶ Provalo online](https://francescofdd5.github.io/Planim-inator/)
+
+[Scarica `index.html`](https://github.com/FrancescoFdd5/Planim-inator/raw/main/index.html) · [Guida all'uso](#guida-alluso) · [Scorciatoie](#scorciatoie-da-tastiera-e-mouse)
+
 ![Planim-inator con la planimetria di esempio](docs/screenshot-chiaro.png)
 
 </div>
@@ -67,7 +71,11 @@ Funziona nel browser, anche offline, senza installare niente e senza creare acco
 
 ## Avvio rapido
 
-### Usarlo subito sul tuo computer
+### Provalo online
+
+Apri **<https://francescofdd5.github.io/Planim-inator/>**: l'editor parte subito nel browser, senza installare niente. Anche nella versione online i progetti restano sul tuo dispositivo.
+
+### Usarlo sul tuo computer
 
 1. Scarica [`index.html`](https://github.com/FrancescoFdd5/Planim-inator/raw/main/index.html) (oppure clona il repository).
 2. Aprilo con doppio clic: si apre nel browser predefinito.
@@ -660,6 +668,7 @@ Planim-inator richiede un browser recente che supporti JavaScript moderno (ES202
 - **Nessuna richiesta di rete:** niente analisi, niente tracciamento, niente font o librerie caricati da internet.
 - **Ripristino automatico** solo nella memoria locale del browser, sul tuo dispositivo.
 - **I file** (`.json`, `.png`, `.svg`) vengono creati solo quando li scarichi tu.
+- **Versione online:** la pagina viene scaricata dai server di GitHub Pages, come qualsiasi sito. Dopo il caricamento l'editor non invia niente: i tuoi disegni non lasciano il browser.
 
 > **Se contribuisci al repository:** la pianta della tua casa è un dato personale. Il file [`.gitignore`](.gitignore) esclude già i progetti e le immagini salvati con il nome predefinito dell'editor, ma controlla sempre cosa stai per pubblicare.
 
