@@ -1,0 +1,15 @@
+# Progetti ed esportazioni salvati dall'editor (nome-AAAAMMGG-HHMM.ext):
+# possono contenere la pianta di una casa vera, quindi restano fuori dal repository.
+*-[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]-[0-9][0-9][0-9][0-9].json
+*-[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]-[0-9][0-9][0-9][0-9].png
+*-[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]-[0-9][0-9][0-9][0-9].svg
+
+# File di sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Impostazioni locali di editor e strumenti
+.vscode/
+.idea/
+.claude/settings.local.json
