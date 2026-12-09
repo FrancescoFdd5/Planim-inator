@@ -115,68 +115,76 @@ table.keys td:first-child{width:118px;white-space:nowrap}
   <div id="topbar">
     <div class="brand">🏠 Planim<span>-inator</span></div>
 
+    <!-- I testi dell'interfaccia arrivano dal dizionario STR (sezione «lingue» dello script):
+         data-i18n = testo, data-i18n-title = suggerimento, data-i18n-html = testo con markup -->
     <div class="grp" id="tools">
-      <button class="btn" data-tool="select" title="Seleziona / sposta (V)">⬚ Seleziona</button>
-      <button class="btn" data-tool="wall"   title="Disegna muri (W)">▭ Muro</button>
-      <button class="btn" data-tool="room"   title="Stanza poligonale (R)">⬠ Stanza</button>
-      <button class="btn" data-tool="rect"   title="Stanza rettangolare (E)">▢ Rett.</button>
-      <button class="btn" data-tool="dim"    title="Quota / misura (Q)">↔ Quota</button>
-      <button class="btn" data-tool="text"   title="Testo libero (T)">A Testo</button>
-      <button class="btn" data-tool="pan"    title="Panoramica (H / barra spaziatrice)">✋</button>
+      <button class="btn" data-tool="select" data-i18n="b.select" data-i18n-title="t.select"></button>
+      <button class="btn" data-tool="wall"   data-i18n="b.wall"   data-i18n-title="t.wall"></button>
+      <button class="btn" data-tool="room"   data-i18n="b.room"   data-i18n-title="t.room"></button>
+      <button class="btn" data-tool="rect"   data-i18n="b.rect"   data-i18n-title="t.rect"></button>
+      <button class="btn" data-tool="dim"    data-i18n="b.dim"    data-i18n-title="t.dim"></button>
+      <button class="btn" data-tool="text"   data-i18n="b.text"   data-i18n-title="t.text"></button>
+      <button class="btn" data-tool="pan"    data-i18n-title="t.pan">✋</button>
     </div>
 
     <div class="grp">
-      <button class="btn ghost" id="bUndo" title="Annulla (Ctrl+Z)">↶</button>
-      <button class="btn ghost" id="bRedo" title="Ripeti (Ctrl+Y)">↷</button>
+      <button class="btn ghost" id="bUndo" data-i18n-title="t.undo">↶</button>
+      <button class="btn ghost" id="bRedo" data-i18n-title="t.redo">↷</button>
     </div>
 
     <div class="grp">
-      <label class="inline" title="Passo griglia in cm">Griglia
+      <label class="inline" data-i18n-title="t.grid"><span data-i18n="l.grid"></span>
         <select id="gridSize">
           <option value="5">5 cm</option><option value="10" selected>10 cm</option>
           <option value="20">20 cm</option><option value="25">25 cm</option><option value="50">50 cm</option>
         </select>
       </label>
-      <button class="btn" id="bSnap" title="Aggancio alla griglia (S)">🧲</button>
-      <button class="btn" id="bGrid" title="Mostra griglia (G)">▦</button>
+      <button class="btn" id="bSnap" data-i18n-title="t.snap">🧲</button>
+      <button class="btn" id="bGrid" data-i18n-title="t.showGrid">▦</button>
     </div>
 
     <div class="grp">
-      <label class="inline">Tema
+      <label class="inline"><span data-i18n="l.theme"></span>
         <select id="theme">
-          <option value="chiaro">Chiaro</option>
-          <option value="caldo">Caldo</option>
-          <option value="minimal">Minimal</option>
-          <option value="blueprint">Blueprint</option>
-          <option value="notte">Notte</option>
+          <option value="chiaro"    data-i18n="th.chiaro"></option>
+          <option value="caldo"     data-i18n="th.caldo"></option>
+          <option value="minimal"   data-i18n="th.minimal"></option>
+          <option value="blueprint" data-i18n="th.blueprint"></option>
+          <option value="notte"     data-i18n="th.notte"></option>
         </select>
       </label>
-      <button class="btn" id="bDetect" title="Ricava le stanze dai muri chiusi">⌂ Rileva stanze</button>
+      <button class="btn" id="bDetect" data-i18n="b.detect" data-i18n-title="t.detect"></button>
     </div>
 
     <div class="spacer"></div>
 
     <div class="grp">
-      <button class="btn" id="bZoomOut" title="Zoom -">−</button>
-      <button class="btn ghost" id="bFit" title="Adatta alla finestra (F)">⤢ Adatta</button>
-      <button class="btn" id="bZoomIn" title="Zoom +">+</button>
+      <button class="btn" id="bZoomOut" data-i18n-title="t.zoomOut">−</button>
+      <button class="btn ghost" id="bFit" data-i18n="b.fit" data-i18n-title="t.fit"></button>
+      <button class="btn" id="bZoomIn" data-i18n-title="t.zoomIn">+</button>
     </div>
 
     <div class="grp">
-      <button class="btn" id="bNew" title="Nuovo progetto vuoto">Nuovo</button>
-      <button class="btn" id="bDemo" title="Carica planimetria di esempio">Esempio</button>
-      <button class="btn" id="bSave" title="Salva progetto .json">💾</button>
-      <button class="btn" id="bOpen" title="Apri progetto .json">📂</button>
-      <button class="btn pri" id="bExport" title="Esporta PNG / SVG">⤓ Esporta</button>
-      <button class="btn ghost" id="bHelp" title="Scorciatoie">?</button>
+      <button class="btn" id="bNew" data-i18n="b.new" data-i18n-title="t.new"></button>
+      <button class="btn" id="bDemo" data-i18n="b.demo" data-i18n-title="t.demo"></button>
+      <button class="btn" id="bSave" data-i18n-title="t.save">💾</button>
+      <button class="btn" id="bOpen" data-i18n-title="t.open">📂</button>
+      <button class="btn pri" id="bExport" data-i18n="b.export" data-i18n-title="t.export"></button>
+    </div>
+
+    <div class="grp">
+      <select id="lang" title="Lingua · Language">
+        <option value="it">IT</option><option value="en">EN</option>
+      </select>
+      <button class="btn ghost" id="bHelp" data-i18n-title="t.help">?</button>
     </div>
   </div>
 
   <div id="body">
     <aside id="left">
       <div class="tabs">
-        <button data-tab="lib" class="on">Libreria</button>
-        <button data-tab="layers">Livelli</button>
+        <button data-tab="lib" class="on" data-i18n="tab.lib"></button>
+        <button data-tab="layers" data-i18n="tab.layers"></button>
       </div>
       <div class="pane" id="pane-lib"></div>
       <div class="pane hidden" id="pane-layers"></div>
@@ -212,49 +220,34 @@ table.keys td:first-child{width:118px;white-space:nowrap}
 
 <!-- export modal -->
 <div class="modal hidden" id="mExport"><div class="card">
-  <h3>Esporta planimetria</h3>
+  <h3 data-i18n="ex.title"></h3>
   <div class="grid2">
-    <label class="inline">Formato
-      <select id="exFmt"><option value="png">PNG (immagine)</option><option value="svg">SVG (vettoriale)</option></select></label>
-    <label class="inline">Risoluzione PNG
+    <label class="inline"><span data-i18n="ex.fmt"></span>
+      <select id="exFmt"><option value="png" data-i18n="ex.png"></option><option value="svg" data-i18n="ex.svg"></option></select></label>
+    <label class="inline"><span data-i18n="ex.res"></span>
       <select id="exScale"><option value="1">1× (1 px = 1 cm)</option><option value="2" selected>2×</option>
         <option value="3">3×</option><option value="4">4×</option></select></label>
-    <label class="inline">Sfondo
-      <select id="exBg"><option value="tema">Colore del tema</option><option value="bianco">Bianco</option>
-        <option value="trasparente">Trasparente</option></select></label>
-    <label class="inline">Margine (cm)<input type="number" id="exMargin" value="40" step="10"></label>
+    <label class="inline"><span data-i18n="ex.bg"></span>
+      <select id="exBg"><option value="tema" data-i18n="ex.bgTheme"></option><option value="bianco" data-i18n="ex.bgWhite"></option>
+        <option value="trasparente" data-i18n="ex.bgNone"></option></select></label>
+    <label class="inline"><span data-i18n="ex.margin"></span><input type="number" id="exMargin" value="40" step="10"></label>
   </div>
   <div class="hr"></div>
-  <label class="inline"><input type="checkbox" id="exGrid"> Includi la griglia</label><br>
-  <label class="inline"><input type="checkbox" id="exOnlyVis" checked> Solo elementi visibili (rispetta i livelli)</label>
+  <label class="inline"><input type="checkbox" id="exGrid"> <span data-i18n="ex.grid"></span></label><br>
+  <label class="inline"><input type="checkbox" id="exOnlyVis" checked> <span data-i18n="ex.onlyVis"></span></label>
   <p class="hint" id="exInfo"></p>
   <div class="foot">
-    <button class="btn" data-close>Annulla</button>
-    <button class="btn pri" id="exGo">Esporta</button>
+    <button class="btn" data-close data-i18n="b.cancel"></button>
+    <button class="btn pri" id="exGo" data-i18n="b.exportGo"></button>
   </div>
 </div></div>
 
-<!-- help modal -->
+<!-- help modal: le righe della tabella arrivano da STR['help.rows'] -->
 <div class="modal hidden" id="mHelp"><div class="card">
-  <h3>Scorciatoie e comandi</h3>
-  <table class="keys">
-    <tr><td><kbd>V</kbd> <kbd>W</kbd> <kbd>R</kbd> <kbd>E</kbd> <kbd>Q</kbd> <kbd>T</kbd> <kbd>H</kbd></td><td>Seleziona · Muro · Stanza · Rettangolo · Quota · Testo · Panoramica</td></tr>
-    <tr><td><kbd>Spazio</kbd>+trascina</td><td>Panoramica (anche tasto centrale o destro del mouse)</td></tr>
-    <tr><td><kbd>Rotellina</kbd></td><td>Zoom sul puntatore · <kbd>F</kbd> adatta alla finestra</td></tr>
-    <tr><td><kbd>Shift</kbd>+clic</td><td>Aggiunge/toglie dalla selezione</td></tr>
-    <tr><td><kbd>Shift</kbd> mentre disegni</td><td>Vincola a 0° / 45° / 90°; nella rotazione scatti di 15°</td></tr>
-    <tr><td><kbd>Alt</kbd> mentre trascini</td><td>Disattiva temporaneamente l'aggancio</td></tr>
-    <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Y</kbd></td><td>Annulla / Ripeti</td></tr>
-    <tr><td><kbd>Ctrl</kbd>+<kbd>C</kbd>/<kbd>V</kbd>/<kbd>D</kbd></td><td>Copia · Incolla · Duplica</td></tr>
-    <tr><td><kbd>Ctrl</kbd>+<kbd>A</kbd></td><td>Seleziona tutto · <kbd>Esc</kbd> annulla / deseleziona</td></tr>
-    <tr><td><kbd>Canc</kbd></td><td>Elimina la selezione</td></tr>
-    <tr><td><kbd>←↑→↓</kbd></td><td>Sposta di 1 passo griglia (<kbd>Shift</kbd> = ×5)</td></tr>
-    <tr><td><kbd>Invio</kbd> / doppio clic</td><td>Chiude il muro o la stanza in corso</td></tr>
-    <tr><td>Doppio clic su stanza</td><td>Aggiunge un vertice sul lato più vicino</td></tr>
-    <tr><td><kbd>Alt</kbd>+clic su vertice</td><td>Elimina il vertice</td></tr>
-  </table>
-  <p class="hint">Porte e finestre si <b>agganciano automaticamente</b> al muro più vicino quando le trascini: assumono l'inclinazione e lo spessore del muro.</p>
-  <div class="foot"><button class="btn pri" data-close>Chiudi</button></div>
+  <h3 data-i18n="help.title"></h3>
+  <table class="keys" id="helpKeys"></table>
+  <p class="hint" data-i18n-html="help.snap"></p>
+  <div class="foot"><button class="btn pri" data-close data-i18n="b.close"></button></div>
 </div></div>
 
 <input type="file" id="fileIn" accept=".json,application/json" style="display:none">
@@ -301,8 +294,210 @@ function segIx(a,b,c,d){const r=[b[0]-a[0],b[1]-a[1]],s=[d[0]-c[0],d[1]-c[1]];
 function lineIx(p1,d1,p2,d2){const den=d1[0]*d2[1]-d1[1]*d2[0];if(Math.abs(den)<1e-9)return null;
   const t=((p2[0]-p1[0])*d2[1]-(p2[1]-p1[1])*d2[0])/den;return [p1[0]+d1[0]*t,p1[1]+d1[1]*t];}
 function rot2(x,y,deg){const c=Math.cos(deg*DEG),s=Math.sin(deg*DEG);return [x*c-y*s,x*s+y*c];}
-const fmtM=v=>(v/100).toFixed(2).replace('.',',')+' m';
-const fmtA=v=>(v/10000).toFixed(1).replace('.',',')+' m²';
+// in italiano la virgola decimale, in inglese il punto
+const fmtNum=(v,d)=>{const s=v.toFixed(d);return LANG==='it'?s.replace('.',','):s;};
+const fmtM=v=>fmtNum(v/100,2)+' m';
+const fmtA=v=>fmtNum(v/10000,1)+' m²';
+
+/* --------------------------------- lingue --------------------------------- */
+/* Ogni testo dell'interfaccia è una coppia [italiano, inglese]; un valore può essere una funzione
+   con parametri. Le chiavi «def.*» sono i nomi predefiniti che finiscono nel progetto (esempio,
+   «Stanza 1»…): quando cambi lingua vengono tradotti anche nel disegno, i nomi scelti da te no. */
+const LANGS=['it','en'], LANG_KEY='planiminator.lang';
+const STR={
+  'doc.title':['Planim-inator — Editor di planimetrie','Planim-inator — Floor plan editor'],
+  'doc.desc':['Planim-inator: editor di planimetrie nel browser, file singolo e offline.',
+              'Planim-inator: a floor plan editor in your browser, in a single file, working offline.'],
+  // barra in alto
+  'b.select':['⬚ Seleziona','⬚ Select'],      't.select':['Seleziona / sposta (V)','Select / move (V)'],
+  'b.wall':['▭ Muro','▭ Wall'],               't.wall':['Disegna muri (W)','Draw walls (W)'],
+  'b.room':['⬠ Stanza','⬠ Room'],             't.room':['Stanza poligonale (R)','Polygon room (R)'],
+  'b.rect':['▢ Rett.','▢ Rect.'],             't.rect':['Stanza rettangolare (E)','Rectangular room (E)'],
+  'b.dim':['↔ Quota','↔ Measure'],            't.dim':['Quota / misura (Q)','Measurement line (Q)'],
+  'b.text':['A Testo','A Text'],              't.text':['Testo libero (T)','Free text (T)'],
+  't.pan':['Panoramica (H / barra spaziatrice)','Pan (H / space bar)'],
+  't.undo':['Annulla (Ctrl+Z)','Undo (Ctrl+Z)'], 't.redo':['Ripeti (Ctrl+Y)','Redo (Ctrl+Y)'],
+  'l.grid':['Griglia','Grid'],                't.grid':['Passo griglia in cm','Grid spacing in cm'],
+  't.snap':['Aggancio alla griglia (S)','Snap to grid (S)'], 't.showGrid':['Mostra griglia (G)','Show grid (G)'],
+  'l.theme':['Tema','Theme'],
+  'th.chiaro':['Chiaro','Light'], 'th.caldo':['Caldo','Warm'], 'th.minimal':['Minimal','Minimal'],
+  'th.blueprint':['Blueprint','Blueprint'], 'th.notte':['Notte','Night'],
+  'b.detect':['⌂ Rileva stanze','⌂ Detect rooms'], 't.detect':['Ricava le stanze dai muri chiusi','Create rooms from closed walls'],
+  't.zoomOut':['Zoom indietro','Zoom out'], 't.zoomIn':['Zoom avanti','Zoom in'],
+  'b.fit':['⤢ Adatta','⤢ Fit'],               't.fit':['Adatta alla finestra (F)','Fit to window (F)'],
+  'b.new':['Nuovo','New'],                    't.new':['Nuovo progetto vuoto','New empty project'],
+  'b.demo':['Esempio','Sample'],              't.demo':['Carica planimetria di esempio','Load the sample floor plan'],
+  't.save':['Salva progetto .json (Ctrl+S)','Save project .json (Ctrl+S)'],
+  't.open':['Apri progetto .json','Open project .json'],
+  'b.export':['⤓ Esporta','⤓ Export'],        't.export':['Esporta PNG / SVG (Ctrl+E)','Export PNG / SVG (Ctrl+E)'],
+  't.help':['Scorciatoie','Shortcuts'],
+  'tab.lib':['Libreria','Library'], 'tab.layers':['Livelli','Layers'],
+  // finestra di esportazione
+  'ex.title':['Esporta planimetria','Export floor plan'],
+  'ex.fmt':['Formato','Format'], 'ex.png':['PNG (immagine)','PNG (image)'], 'ex.svg':['SVG (vettoriale)','SVG (vector)'],
+  'ex.res':['Risoluzione PNG','PNG resolution'],
+  'ex.bg':['Sfondo','Background'], 'ex.bgTheme':['Colore del tema','Theme color'],
+  'ex.bgWhite':['Bianco','White'], 'ex.bgNone':['Trasparente','Transparent'],
+  'ex.margin':['Margine (cm)','Margin (cm)'],
+  'ex.grid':['Includi la griglia','Include the grid'],
+  'ex.onlyVis':['Solo elementi visibili (rispetta i livelli)','Visible elements only (follows the layers)'],
+  'ex.info':[(w,h,pw,ph)=>`Area: ${w} × ${h} — PNG risultante ${pw} × ${ph} px`,
+             (w,h,pw,ph)=>`Area: ${w} × ${h} — resulting PNG ${pw} × ${ph} px`],
+  'b.cancel':['Annulla','Cancel'], 'b.exportGo':['Esporta','Export'], 'b.close':['Chiudi','Close'],
+  // finestra delle scorciatoie
+  'help.title':['Scorciatoie e comandi','Shortcuts and controls'],
+  'help.rows':[[
+    ['<kbd>V</kbd> <kbd>W</kbd> <kbd>R</kbd> <kbd>E</kbd> <kbd>Q</kbd> <kbd>T</kbd> <kbd>H</kbd>','Seleziona · Muro · Stanza · Rettangolo · Quota · Testo · Panoramica'],
+    ['<kbd>Spazio</kbd>+trascina','Panoramica (anche tasto centrale o destro del mouse)'],
+    ['<kbd>Rotellina</kbd>','Zoom sul puntatore · <kbd>F</kbd> adatta alla finestra'],
+    ['<kbd>Shift</kbd>+clic','Aggiunge/toglie dalla selezione'],
+    ['<kbd>Shift</kbd> mentre disegni','Vincola a 0° / 45° / 90°; nella rotazione scatti di 15°'],
+    ['<kbd>Alt</kbd> mentre trascini',"Disattiva temporaneamente l'aggancio"],
+    ['<kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Y</kbd>','Annulla / Ripeti'],
+    ['<kbd>Ctrl</kbd>+<kbd>C</kbd>/<kbd>V</kbd>/<kbd>D</kbd>','Copia · Incolla · Duplica'],
+    ['<kbd>Ctrl</kbd>+<kbd>A</kbd>','Seleziona tutto · <kbd>Esc</kbd> annulla / deseleziona'],
+    ['<kbd>Canc</kbd>','Elimina la selezione'],
+    ['<kbd>←↑→↓</kbd>','Sposta di 1 passo griglia (<kbd>Shift</kbd> = ×5)'],
+    ['<kbd>Invio</kbd> / doppio clic','Chiude il muro o la stanza in corso'],
+    ['Doppio clic su stanza','Aggiunge un vertice sul lato più vicino'],
+    ['<kbd>Alt</kbd>+clic su vertice','Elimina il vertice']
+  ],[
+    ['<kbd>V</kbd> <kbd>W</kbd> <kbd>R</kbd> <kbd>E</kbd> <kbd>Q</kbd> <kbd>T</kbd> <kbd>H</kbd>','Select · Wall · Room · Rectangle · Measure · Text · Pan'],
+    ['<kbd>Space</kbd>+drag','Pan (also with the middle or right mouse button)'],
+    ['<kbd>Wheel</kbd>','Zoom at the pointer · <kbd>F</kbd> fit to window'],
+    ['<kbd>Shift</kbd>+click','Add to / remove from the selection'],
+    ['<kbd>Shift</kbd> while drawing','Lock to 0° / 45° / 90°; 15° steps when rotating'],
+    ['<kbd>Alt</kbd> while dragging','Temporarily turn snapping off'],
+    ['<kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Y</kbd>','Undo / Redo'],
+    ['<kbd>Ctrl</kbd>+<kbd>C</kbd>/<kbd>V</kbd>/<kbd>D</kbd>','Copy · Paste · Duplicate'],
+    ['<kbd>Ctrl</kbd>+<kbd>A</kbd>','Select all · <kbd>Esc</kbd> cancel / deselect'],
+    ['<kbd>Del</kbd>','Delete the selection'],
+    ['<kbd>←↑→↓</kbd>','Move by 1 grid step (<kbd>Shift</kbd> = ×5)'],
+    ['<kbd>Enter</kbd> / double-click','Finish the current wall or room'],
+    ['Double-click on a room','Add a vertex on the nearest side'],
+    ['<kbd>Alt</kbd>+click on a vertex','Delete the vertex']
+  ]],
+  'help.snap':["Porte e finestre si <b>agganciano automaticamente</b> al muro più vicino quando le trascini: assumono l'inclinazione e lo spessore del muro.",
+               "Doors and windows <b>snap automatically</b> to the nearest wall when you drag them: they take on the wall's angle and thickness."],
+  // suggerimenti in basso a sinistra
+  'hint.select':['Clic per selezionare · trascina per spostare · Shift per aggiungere','Click to select · drag to move · Shift to add'],
+  'hint.wall':['Clic per i vertici del muro · Invio o doppio clic per terminare · Shift vincola gli angoli',
+               'Click to place the wall corners · Enter or double-click to finish · Shift locks the angles'],
+  'hint.room':['Clic per ogni vertice · clic sul primo punto o Invio per chiudere','Click each corner · click the first point or press Enter to close'],
+  'hint.rect':['Trascina (oppure due clic) per creare una stanza rettangolare','Drag (or click twice) to create a rectangular room'],
+  'hint.dim':['Trascina o fai due clic: punto iniziale e finale della quota','Drag or click twice: start and end of the measurement'],
+  'hint.text':['Clic dove inserire il testo','Click where you want the text'],
+  'hint.pan':['Trascina per spostare la vista','Drag to move the view'],
+  'hint.place':[n=>`Clic sulla planimetria per inserire «${n}»`,n=>`Click on the plan to place “${n}”`],
+  // messaggi e domande
+  'm.undone':['Annullato','Undone'], 'm.redone':['Ripetuto','Redone'],
+  'm.noRooms':['Nessuna stanza chiusa trovata: verifica che i muri si tocchino','No closed rooms found: check that the walls touch'],
+  'm.pickRoom':['Seleziona una stanza da aggiornare','Select a room to update'],
+  'm.noPerimeter':['Nessun perimetro chiuso attorno a questa stanza','No closed perimeter around this room'],
+  'm.refitted':['Forma aggiornata dai muri','Shape updated from the walls'],
+  'm.detected':[n=>`${n} ${n===1?'stanza rilevata':'stanze rilevate'}`,n=>`${n} ${n===1?'room':'rooms'} detected`],
+  'm.noNewRooms':['Nessuna nuova stanza da aggiungere','No new rooms to add'],
+  'm.vAdded':['Vertice aggiunto','Vertex added'], 'm.vDeleted':['Vertice eliminato','Vertex deleted'],
+  'm.copied':[n=>`${n} copiati`,n=>`${n} copied`],
+  'm.snap':[on=>'Aggancio '+(on?'attivo':'disattivo'),on=>'Snapping '+(on?'on':'off')],
+  'm.svgDone':['SVG esportato','SVG exported'],
+  'm.pngDone':[(w,h)=>`PNG esportato — ${w}×${h} px`,(w,h)=>`PNG exported — ${w}×${h} px`],
+  'm.tooBig':['Immagine troppo grande: riduci la risoluzione','Image too large: lower the resolution'],
+  'm.pngFail':['Esportazione PNG non riuscita: usa il formato SVG','PNG export failed: use the SVG format'],
+  'm.convErr':['Errore nella conversione: prova con il formato SVG','Conversion error: try the SVG format'],
+  'm.saved':['Progetto salvato','Project saved'], 'm.loaded':['Progetto caricato','Project loaded'],
+  'm.badFile':['File non valido','Invalid file'],
+  'm.newDone':['Nuovo progetto','New project'], 'm.demoDone':['Esempio caricato','Sample loaded'],
+  'm.restored':['Progetto precedente ripristinato','Previous project restored'],
+  'q.new':['Creare un nuovo progetto vuoto? Le modifiche non salvate andranno perse.',
+           'Create a new empty project? Unsaved changes will be lost.'],
+  'q.demo':['Caricare la planimetria di esempio? Il lavoro attuale verrà sostituito.',
+            'Load the sample floor plan? Your current work will be replaced.'],
+  'q.text':['Testo da inserire:','Text to insert:'], 'q.editText':['Modifica testo:','Edit text:'],
+  // scheda Livelli
+  'ly.general':['Visibilità generale','General visibility'],
+  'ly.rooms':['Stanze','Rooms'], 'ly.walls':['Muri','Walls'], 'ly.items':['Oggetti','Objects'],
+  'ly.dims':['Quote','Measurements'], 'ly.texts':['Testi','Texts'],
+  'ly.labels':['Etichette','Labels'],
+  'ly.roomNames':['Nomi delle stanze','Room names'], 'ly.areas':['Superficie (m²)','Area (m²)'],
+  'ly.roomSize':['Ingombro (L × H)','Size (W × H)'], 'ly.itemNames':['Nomi degli oggetti','Object names'],
+  'ly.cats':['Categorie di oggetti','Object categories'],
+  'ly.cat':['categoria','category'], 'ly.obj':['ogg.','obj.'], 'ly.names':['nomi','names'],
+  'ly.roomList':['Elenco stanze','Room list'],
+  'ly.noRooms':['Nessuna stanza. Usa <b>Rett.</b>, <b>Stanza</b> oppure <b>Rileva stanze</b>.',
+                'No rooms yet. Use <b>Rect.</b>, <b>Room</b> or <b>Detect rooms</b>.'],
+  'ly.unnamed':['senza nome','unnamed'],
+  // pannello delle proprietà
+  'ty.wall':['Muro','Wall'], 'ty.room':['Stanza','Room'], 'ty.item':['Oggetto','Object'],
+  'ty.dim':['Quota','Measurement'], 'ty.text':['Testo','Text'],
+  'p.nSel':[n=>`${n} elementi selezionati`,n=>`${n} items selected`],
+  'p.name':['Nome','Name'], 'p.cat':['Categoria','Category'], 'p.geom':['Geometria','Geometry'],
+  'p.width':['Larghezza','Width'], 'p.depth':['Profondità','Depth'],
+  'p.rot':['Rotazione °','Rotation °'], 'p.radius':['Raggio angoli','Corner radius'],
+  'p.mirror':['Specchia','Mirror'], 'p.rot90':['Ruota di 90°','Rotate 90°'], 'p.snapWall':['Aggancia al muro','Snap to wall'],
+  'p.look':['Aspetto','Appearance'], 'p.fill':['Riempimento','Fill'], 'p.stroke':['Bordo','Border'],
+  'p.strokeW':['Spessore bordo','Border width'], 'p.opacity':['Opacità %','Opacity %'],
+  'p.label':['Etichetta','Label'], 'p.showName':['Mostra il nome','Show the name'], 'p.hideName':['Nascondi il nome','Hide the name'],
+  'p.size':['Dimensione','Size'], 'p.textColor':['Colore testo','Text color'],
+  'p.dragName':['Trascina il nome sulla planimetria per posizionarlo.','Drag the name on the plan to move it.'],
+  'p.resetLabel':['Ripristina posizione','Reset position'],
+  'p.x1':['X inizio','Start X'], 'p.y1':['Y inizio','Start Y'], 'p.x2':['X fine','End X'], 'p.y2':['Y fine','End Y'],
+  'p.length':['Lunghezza','Length'], 'p.angle':['Angolo °','Angle °'], 'p.thickness':['Spessore','Thickness'],
+  'p.color':['Colore','Color'],
+  'p.wallHint':['Trascina i cerchietti alle estremità per allungare o ruotare il muro. Le stanze con riempimento «legato ai muri» seguono questo colore.',
+                'Drag the small circles at the ends to lengthen or rotate the wall. Rooms filled “linked to walls” follow this color.'],
+  'p.area':['Superficie','Area'], 'p.bbox':['Ingombro','Size'], 'p.vertices':['Vertici','Vertices'],
+  'p.fillTheme':['Colore del tema','Theme color'], 'p.fillWall':['Legato ai muri','Linked to walls'], 'p.fillCustom':['Personalizzato','Custom'],
+  'p.preview':['Anteprima','Preview'], 'p.borderPx':['Bordo px','Border px'], 'p.borderColor':['Colore bordo','Border color'],
+  'p.shape':['Forma','Shape'], 'p.refit':['Aggiorna dai muri','Update from walls'], 'p.rectify':['Rendi rettangolare','Make rectangular'],
+  'p.roomHint':['Doppio clic su un lato = nuovo vertice · <kbd>Alt</kbd>+clic su un vertice = elimina · trascina i quadratini viola per scalare tutta la stanza.',
+                'Double-click a side = new vertex · <kbd>Alt</kbd>+click a vertex = delete · drag the purple squares to scale the whole room.'],
+  'p.lineDist':['Distanza linea','Line offset'], 'p.textSize':['Testo','Text size'],
+  'p.measured':['Lunghezza misurata','Measured length'],
+  'p.text':['Testo','Text'], 'p.bold':['Grassetto','Bold'], 'p.align':['Allineamento','Alignment'],
+  'p.left':['Sinistra','Left'], 'p.center':['Centro','Center'], 'p.right':['Destra','Right'],
+  'p.multiHint':['Modifiche applicate a tutti gli elementi compatibili.','Changes apply to every compatible item.'],
+  'p.wallThick':['Spessore muro','Wall thickness'], 'p.wallColor':['Colore muro','Wall color'],
+  'p.alignH':['Allinea orizzontale','Align horizontally'], 'p.alignV':['Allinea verticale','Align vertically'],
+  'p.order':['Ordine','Order'], 'p.front':['Porta in primo piano','Bring to front'], 'p.back':['Porta in fondo','Send to back'],
+  'p.actions':['Azioni','Actions'], 'p.dup':['Duplica (Ctrl+D)','Duplicate (Ctrl+D)'], 'p.del':['Elimina (Canc)','Delete (Del)'],
+  'p.useTheme':['Usa il colore del tema','Use the theme color'],
+  // pannello del progetto (nessuna selezione)
+  'sc.project':['Progetto','Project'], 'sc.summary':['Riepilogo','Summary'], 'sc.totalArea':['Superficie totale','Total area'],
+  'sc.themeColors':[n=>`Colori del tema «${n}»`,n=>`“${n}” theme colors`],
+  'sc.ink':['Testi e quote','Texts and measurements'],
+  'sc.tips':['Seleziona un elemento per modificarne colori, misure e nome.<br><br><b>Suggerimenti</b><br>'+
+    '• <b>Rileva stanze</b> ricava automaticamente i pavimenti da tutti i muri chiusi.<br>'+
+    '• Con il riempimento «legato ai muri» il colore della stanza segue quello del muro che la delimita.<br>'+
+    '• Trascina i nomi (stanze e oggetti) per spostarli liberamente.<br>'+
+    '• Nella scheda <b>Livelli</b> puoi nascondere oggetti e nomi per categoria.',
+    'Select an item to change its colors, size and name.<br><br><b>Tips</b><br>'+
+    '• <b>Detect rooms</b> creates the floors from every closed set of walls.<br>'+
+    '• With the “linked to walls” fill, a room takes the color of the wall around it.<br>'+
+    '• Drag the names (rooms and objects) to move them freely.<br>'+
+    '• In the <b>Layers</b> tab you can hide objects and names by category.'],
+  // nomi predefiniti che finiscono nel progetto
+  'def.plan':['Planimetria','Floor plan'], 'def.room':['Stanza','Room'], 'def.text':['Testo','Text'],
+  'def.demoName':['Appartamento — piano terra','Apartment — ground floor'],
+  'def.demoTitle':['APPARTAMENTO — PIANO TERRA','APARTMENT — GROUND FLOOR'],
+  'def.living':['Soggiorno','Living room'], 'def.kitchen':['Cucina','Kitchen'], 'def.hall':['Corridoio','Hallway'],
+  'def.master':['Camera matrimoniale','Main bedroom'], 'def.bath':['Bagno','Bathroom'],
+  'def.kids':['Cameretta',"Kids' room"], 'def.entrance':['Ingresso','Entrance']
+};
+function pickLang(){
+  let q=null;try{q=new URLSearchParams(location.search).get('lang');}catch(e){}
+  if(LANGS.includes(q))return q;
+  try{const s=localStorage.getItem(LANG_KEY);if(LANGS.includes(s))return s;}catch(e){}
+  return /^it\b/i.test(navigator.language||'')?'it':'en';
+}
+let LANG=pickLang(), LI=LANGS.indexOf(LANG);
+function tx(k,...a){
+  const e=STR[k];if(!e){console.warn('Testo mancante:',k);return k;}
+  const v=e[LI]!=null?e[LI]:e[0];
+  return typeof v==='function'?v(...a):v;
+}
+const libN=l=>l.n[LI]||l.n[0];     // nome di un oggetto della libreria nella lingua attiva
+const catN=c=>c.name[LI]||c.name[0];
 
 /* ---------------------------------- temi --------------------------------- */
 const THEMES={
@@ -319,65 +514,66 @@ const THEMES={
 };
 
 /* ------------------------------- categorie -------------------------------- */
+/* gli id restano in italiano: sono quelli salvati nei file di progetto */
 const CATS=[
-  {id:'aperture', name:'Porte e finestre', color:'#7f8ea3'},
-  {id:'soggiorno',name:'Soggiorno',        color:'#5b8fc7'},
-  {id:'cucina',   name:'Cucina',           color:'#cf8f4e'},
-  {id:'camera',   name:'Camera da letto',  color:'#9a86cc'},
-  {id:'bagno',    name:'Bagno',            color:'#54a79c'},
-  {id:'esterno',  name:'Esterno e scale',  color:'#79a95f'},
-  {id:'generici', name:'Forme generiche',  color:'#98a2b3'}
+  {id:'aperture', name:['Porte e finestre','Doors & windows'],  color:'#7f8ea3'},
+  {id:'soggiorno',name:['Soggiorno','Living room'],             color:'#5b8fc7'},
+  {id:'cucina',   name:['Cucina','Kitchen'],                    color:'#cf8f4e'},
+  {id:'camera',   name:['Camera da letto','Bedroom'],           color:'#9a86cc'},
+  {id:'bagno',    name:['Bagno','Bathroom'],                    color:'#54a79c'},
+  {id:'esterno',  name:['Esterno e scale','Outdoor & stairs'],  color:'#79a95f'},
+  {id:'generici', name:['Forme generiche','Basic shapes'],      color:'#98a2b3'}
 ];
-const CATNAME=Object.fromEntries(CATS.map(c=>[c.id,c.name]));
 const CATCOL =Object.fromEntries(CATS.map(c=>[c.id,c.color]));
 
 /* -------------------------------- libreria -------------------------------- */
-/* w,h in cm — orientamento base: il "fronte" dell'oggetto guarda verso il basso (+y) */
+/* w,h in cm — orientamento base: il "fronte" dell'oggetto guarda verso il basso (+y)
+   n = [nome italiano, nome inglese] */
 const LIB=[
-  {k:'sofa3',      c:'soggiorno', n:'Divano 3 posti', w:220,h:90},
-  {k:'sofa2',      c:'soggiorno', n:'Divano 2 posti', w:160,h:90},
-  {k:'armchair',   c:'soggiorno', n:'Poltrona',       w:85, h:85},
-  {k:'coffee',     c:'soggiorno', n:'Tavolino',       w:110,h:60},
-  {k:'tvUnit',     c:'soggiorno', n:'Mobile TV',      w:180,h:45},
-  {k:'shelf',      c:'soggiorno', n:'Libreria',       w:180,h:35},
-  {k:'rug',        c:'soggiorno', n:'Tappeto',        w:240,h:160},
-  {k:'plant',      c:'soggiorno', n:'Pianta',         w:50, h:50},
-  {k:'table',      c:'cucina',    n:'Tavolo',         w:160,h:90},
-  {k:'rtable',     c:'cucina',    n:'Tavolo tondo',   w:120,h:120},
-  {k:'chair',      c:'cucina',    n:'Sedia',          w:45, h:45},
-  {k:'kitchen',    c:'cucina',    n:'Cucina lineare', w:260,h:60},
-  {k:'sink',       c:'cucina',    n:'Lavello',        w:60, h:50},
-  {k:'hob',        c:'cucina',    n:'Piano cottura',  w:60, h:60},
-  {k:'fridge',     c:'cucina',    n:'Frigorifero',    w:70, h:70},
-  {k:'oven',       c:'cucina',    n:'Forno',          w:60, h:60},
-  {k:'dishw',      c:'cucina',    n:'Lavastoviglie',  w:60, h:60},
-  {k:'bedD',       c:'camera',    n:'Letto matrim.',  w:160,h:200},
-  {k:'bedS',       c:'camera',    n:'Letto singolo',  w:90, h:200},
-  {k:'night',      c:'camera',    n:'Comodino',       w:45, h:40},
-  {k:'wardrobe',   c:'camera',    n:'Armadio',        w:250,h:60},
-  {k:'desk',       c:'camera',    n:'Scrivania',      w:130,h:60},
-  {k:'dresser',    c:'camera',    n:'Cassettiera',    w:100,h:45},
-  {k:'crib',       c:'camera',    n:'Culla',          w:120,h:65},
-  {k:'toilet',     c:'bagno',     n:'WC',             w:40, h:62},
-  {k:'bidet',      c:'bagno',     n:'Bidet',          w:38, h:55},
-  {k:'basin',      c:'bagno',     n:'Lavabo',         w:65, h:48},
-  {k:'shower',     c:'bagno',     n:'Doccia',         w:90, h:90},
-  {k:'bathtub',    c:'bagno',     n:'Vasca',          w:170,h:75},
-  {k:'washer',     c:'bagno',     n:'Lavatrice',      w:60, h:60},
-  {k:'door',       c:'aperture',  n:'Porta',          w:85, h:10},
-  {k:'door2',      c:'aperture',  n:'Porta doppia',   w:140,h:10},
-  {k:'slide',      c:'aperture',  n:'Porta scorrevole',w:90,h:10},
-  {k:'window',     c:'aperture',  n:'Finestra',       w:120,h:30},
-  {k:'frenchw',    c:'aperture',  n:'Portafinestra',  w:160,h:30},
-  {k:'stairs',     c:'esterno',   n:'Scala',          w:110,h:280},
-  {k:'balcony',    c:'esterno',   n:'Balcone',        w:300,h:120},
-  {k:'car',        c:'esterno',   n:'Auto',           w:180,h:430},
-  {k:'tree',       c:'esterno',   n:'Albero',         w:150,h:150},
-  {k:'rectangle',  c:'generici',  n:'Rettangolo',     w:100,h:60},
-  {k:'circle',     c:'generici',  n:'Cerchio',        w:80, h:80},
-  {k:'lshape',     c:'generici',  n:'Forma a L',      w:120,h:100},
-  {k:'triangle',   c:'generici',  n:'Triangolo',      w:100,h:90},
-  {k:'arrow',      c:'generici',  n:'Freccia',        w:120,h:40}
+  {k:'sofa3',      c:'soggiorno', n:['Divano 3 posti','3-seat sofa'],     w:220,h:90},
+  {k:'sofa2',      c:'soggiorno', n:['Divano 2 posti','2-seat sofa'],     w:160,h:90},
+  {k:'armchair',   c:'soggiorno', n:['Poltrona','Armchair'],              w:85, h:85},
+  {k:'coffee',     c:'soggiorno', n:['Tavolino','Coffee table'],          w:110,h:60},
+  {k:'tvUnit',     c:'soggiorno', n:['Mobile TV','TV stand'],             w:180,h:45},
+  {k:'shelf',      c:'soggiorno', n:['Libreria','Bookcase'],              w:180,h:35},
+  {k:'rug',        c:'soggiorno', n:['Tappeto','Rug'],                    w:240,h:160},
+  {k:'plant',      c:'soggiorno', n:['Pianta','Plant'],                   w:50, h:50},
+  {k:'table',      c:'cucina',    n:['Tavolo','Table'],                   w:160,h:90},
+  {k:'rtable',     c:'cucina',    n:['Tavolo tondo','Round table'],       w:120,h:120},
+  {k:'chair',      c:'cucina',    n:['Sedia','Chair'],                    w:45, h:45},
+  {k:'kitchen',    c:'cucina',    n:['Cucina lineare','Kitchen counter'], w:260,h:60},
+  {k:'sink',       c:'cucina',    n:['Lavello','Sink'],                   w:60, h:50},
+  {k:'hob',        c:'cucina',    n:['Piano cottura','Cooktop'],          w:60, h:60},
+  {k:'fridge',     c:'cucina',    n:['Frigorifero','Fridge'],             w:70, h:70},
+  {k:'oven',       c:'cucina',    n:['Forno','Oven'],                     w:60, h:60},
+  {k:'dishw',      c:'cucina',    n:['Lavastoviglie','Dishwasher'],       w:60, h:60},
+  {k:'bedD',       c:'camera',    n:['Letto matrim.','Double bed'],       w:160,h:200},
+  {k:'bedS',       c:'camera',    n:['Letto singolo','Single bed'],       w:90, h:200},
+  {k:'night',      c:'camera',    n:['Comodino','Nightstand'],            w:45, h:40},
+  {k:'wardrobe',   c:'camera',    n:['Armadio','Wardrobe'],               w:250,h:60},
+  {k:'desk',       c:'camera',    n:['Scrivania','Desk'],                 w:130,h:60},
+  {k:'dresser',    c:'camera',    n:['Cassettiera','Dresser'],            w:100,h:45},
+  {k:'crib',       c:'camera',    n:['Culla','Crib'],                     w:120,h:65},
+  {k:'toilet',     c:'bagno',     n:['WC','Toilet'],                      w:40, h:62},
+  {k:'bidet',      c:'bagno',     n:['Bidet','Bidet'],                    w:38, h:55},
+  {k:'basin',      c:'bagno',     n:['Lavabo','Washbasin'],               w:65, h:48},
+  {k:'shower',     c:'bagno',     n:['Doccia','Shower'],                  w:90, h:90},
+  {k:'bathtub',    c:'bagno',     n:['Vasca','Bathtub'],                  w:170,h:75},
+  {k:'washer',     c:'bagno',     n:['Lavatrice','Washing machine'],      w:60, h:60},
+  {k:'door',       c:'aperture',  n:['Porta','Door'],                     w:85, h:10},
+  {k:'door2',      c:'aperture',  n:['Porta doppia','Double door'],       w:140,h:10},
+  {k:'slide',      c:'aperture',  n:['Porta scorrevole','Sliding door'],  w:90, h:10},
+  {k:'window',     c:'aperture',  n:['Finestra','Window'],                w:120,h:30},
+  {k:'frenchw',    c:'aperture',  n:['Portafinestra','French window'],    w:160,h:30},
+  {k:'stairs',     c:'esterno',   n:['Scala','Stairs'],                   w:110,h:280},
+  {k:'balcony',    c:'esterno',   n:['Balcone','Balcony'],                w:300,h:120},
+  {k:'car',        c:'esterno',   n:['Auto','Car'],                       w:180,h:430},
+  {k:'tree',       c:'esterno',   n:['Albero','Tree'],                    w:150,h:150},
+  {k:'rectangle',  c:'generici',  n:['Rettangolo','Rectangle'],           w:100,h:60},
+  {k:'circle',     c:'generici',  n:['Cerchio','Circle'],                 w:80, h:80},
+  {k:'lshape',     c:'generici',  n:['Forma a L','L-shape'],              w:120,h:100},
+  {k:'triangle',   c:'generici',  n:['Triangolo','Triangle'],             w:100,h:90},
+  {k:'arrow',      c:'generici',  n:['Freccia','Arrow'],                  w:120,h:40}
 ];
 const LIBMAP=Object.fromEntries(LIB.map(l=>[l.k,l]));
 const OPEN_KINDS=new Set(['door','door2','slide','window','frenchw']);
@@ -461,7 +657,7 @@ function shape(kind,w,h,st){
 function newScene(){
   const catShow={},catName={};
   CATS.forEach(c=>{catShow[c.id]=true;catName[c.id]=c.id!=='aperture'&&c.id!=='generici';});
-  return {v:1,name:'Planimetria',theme:'chiaro',
+  return {v:1,name:tx('def.plan'),theme:'chiaro',
     grid:{size:10,snap:true,show:true},
     show:{rooms:true,walls:true,items:true,roomNames:true,areas:true,roomSize:false,itemNames:true,dims:true,texts:true},
     catShow,catName,
@@ -491,8 +687,8 @@ function commit(){
   if(hist.length>90){hist.shift();}
   hi=hist.length-1;updateHistBtns();autosave();
 }
-function undo(){if(hi<=0)return;hi--;S=JSON.parse(hist[hi]);sel=new Set();afterLoad();toast('Annullato');}
-function redo(){if(hi>=hist.length-1)return;hi++;S=JSON.parse(hist[hi]);sel=new Set();afterLoad();toast('Ripetuto');}
+function undo(){if(hi<=0)return;hi--;S=JSON.parse(hist[hi]);sel=new Set();afterLoad();toast(tx('m.undone'));}
+function redo(){if(hi>=hist.length-1)return;hi++;S=JSON.parse(hist[hi]);sel=new Set();afterLoad();toast(tx('m.redone'));}
 function updateHistBtns(){$('#bUndo').disabled=hi<=0;$('#bRedo').disabled=hi>=hist.length-1;}
 function afterLoad(){index();render();renderProps(true);renderLayers();syncTopbar();updateHistBtns();}
 let saveT=null;
@@ -611,26 +807,26 @@ function insetPoly(pts,off){
 }
 function detectRooms(replaceSelected){
   const faces=detectFaces();
-  if(!faces.length){toast('Nessuna stanza chiusa trovata: verifica che i muri si tocchino');return;}
+  if(!faces.length){toast(tx('m.noRooms'));return;}
   const polys=faces.map(f=>insetPoly(f.pts,f.th.map(t=>t/2))).filter(p=>p.length>=3&&Math.abs(polyArea(p))>800);
   if(replaceSelected){
     const r=selEnts().find(e=>e.type==='room');
-    if(!r){toast('Seleziona una stanza da aggiornare');return;}
+    if(!r){toast(tx('m.pickRoom'));return;}
     const c=polyCentroid(r.points);
     const hit=polys.find(p=>pointInPoly(c,p));
-    if(!hit){toast('Nessun perimetro chiuso attorno a questa stanza');return;}
-    r.points=hit;commit();render();renderProps(true);toast('Forma aggiornata dai muri');return;
+    if(!hit){toast(tx('m.noPerimeter'));return;}
+    r.points=hit;commit();render();renderProps(true);toast(tx('m.refitted'));return;
   }
   let added=0,n=S.rooms.length;
   for(const p of polys){
     const c=polyCentroid(p);
     if(S.rooms.some(r=>pointInPoly(c,r.points)))continue;
-    S.rooms.push({id:uid('r'),type:'room',name:'Stanza '+(++n),points:p,fillMode:'wall',opacity:1,
+    S.rooms.push({id:uid('r'),type:'room',name:tx('def.room')+' '+(++n),points:p,fillMode:'wall',opacity:1,
       fill:T().room,stroke:'none',strokeW:0,lx:0,ly:0,labelSize:20});
     added++;
   }
   index();commit();render();renderLayers();
-  toast(added?`${added} ${added===1?'stanza rilevata':'stanze rilevate'}`:'Nessuna nuova stanza da aggiungere');
+  toast(added?tx('m.detected',added):tx('m.noNewRooms'));
 }
 
 /* --------------------------------- render --------------------------------- */
@@ -975,7 +1171,7 @@ svg.addEventListener('dblclick',e=>{
       const d=distSeg(p,r.points[i],r.points[(i+1)%r.points.length]);
       if(d<bd){bd=d;bi=i;}
     }
-    r.points.splice(bi+1,0,[rnd(p[0],1),rnd(p[1],1)]);commit();render();toast('Vertice aggiunto');
+    r.points.splice(bi+1,0,[rnd(p[0],1),rnd(p[1],1)]);commit();render();toast(tx('m.vAdded'));
   } else if(hit&&hit.ent&&hit.ent.type==='text'){editText(hit.ent);}
 });
 svg.addEventListener('wheel',e=>{
@@ -1108,7 +1304,7 @@ function finishDraw(ev){
     if(draw.pts.length>=3){
       const pts=draw.pts.map(p=>[rnd(p[0],1),rnd(p[1],1)]);
       if(polyArea(pts)<0)pts.reverse();
-      const r={id:uid('r'),type:'room',name:'Stanza '+(S.rooms.length+1),points:pts,fillMode:'theme',
+      const r={id:uid('r'),type:'room',name:tx('def.room')+' '+(S.rooms.length+1),points:pts,fillMode:'theme',
         opacity:1,fill:T().room,stroke:'none',strokeW:0,lx:0,ly:0,labelSize:20};
       S.rooms.push(r);index();sel=new Set([r.id]);renderProps(true);commit();
     }
@@ -1118,7 +1314,7 @@ function finishDraw(ev){
     const a=draw.a,c=draw.cur;
     if(a&&c&&Math.abs(c[0]-a[0])>5&&Math.abs(c[1]-a[1])>5){
       const x=Math.min(a[0],c[0]),y=Math.min(a[1],c[1]),X=Math.max(a[0],c[0]),Y=Math.max(a[1],c[1]);
-      const r={id:uid('r'),type:'room',name:'Stanza '+(S.rooms.length+1),points:[[x,y],[X,y],[X,Y],[x,Y]],
+      const r={id:uid('r'),type:'room',name:tx('def.room')+' '+(S.rooms.length+1),points:[[x,y],[X,y],[X,Y],[x,Y]],
         fillMode:'theme',opacity:1,fill:T().room,stroke:'none',strokeW:0,lx:0,ly:0,labelSize:20};
       S.rooms.push(r);index();sel=new Set([r.id]);renderProps(true);commit();
     }
@@ -1135,7 +1331,7 @@ function finishDraw(ev){
   if(draw.type==='place'){
     const l=LIBMAP[draw.kind],c=draw.cur;
     if(c){
-      const it={id:uid('i'),type:'item',kind:l.k,cat:l.c,name:l.n,
+      const it={id:uid('i'),type:'item',kind:l.k,cat:l.c,name:libN(l),
         x:rnd(c[0]-l.w/2,1),y:rnd(c[1]-l.h/2,1),w:l.w,h:l.h,rot:0,
         fill:null,stroke:null,strokeW:2,radius:2,showLabel:true,lx:null,ly:null,labelSize:12};
       S.items.push(it);index();sel=new Set([it.id]);
@@ -1146,31 +1342,27 @@ function finishDraw(ev){
   }
 }
 function addText(p){
-  const t=prompt('Testo da inserire:','Testo');
+  const t=prompt(tx('q.text'),tx('def.text'));
   if(t==null||!t.trim()){setTool('select');return;}
   const x={id:uid('t'),type:'text',x:rnd(p[0],1),y:rnd(p[1],1),text:t,size:26,color:null,bold:false,rot:0,anchor:'middle'};
   S.texts.push(x);index();sel=new Set([x.id]);setTool('select');renderProps(true);commit();render();
 }
 function editText(e){
-  const t=prompt('Modifica testo:',e.text||'');
+  const t=prompt(tx('q.editText'),e.text||'');
   if(t==null)return;e.text=t;commit();render();renderProps(true);
 }
 
 /* --------------------------------- tools ---------------------------------- */
-const HINTS={
-  select:'Clic per selezionare · trascina per spostare · Shift per aggiungere',
-  wall:'Clic per i vertici del muro · Invio o doppio clic per terminare · Shift vincola gli angoli',
-  room:'Clic per ogni vertice · clic sul primo punto o Invio per chiudere',
-  rect:'Trascina (oppure due clic) per creare una stanza rettangolare',
-  dim:'Trascina o fai due clic: punto iniziale e finale della quota',
-  text:'Clic dove inserire il testo',
-  pan:'Trascina per spostare la vista'
-};
+// il suggerimento in basso a sinistra dipende dallo strumento attivo (testi: STR['hint.*'])
+function updateHint(){
+  $('#cHint').textContent=tool==='place'&&draw&&draw.kind?tx('hint.place',libN(LIBMAP[draw.kind])):
+    (STR['hint.'+tool]?tx('hint.'+tool):'');
+}
 function setTool(t){
   tool=t;draw=null;placeKind=null;
   $$('#tools .btn').forEach(b=>b.classList.toggle('on',b.dataset.tool===t));
   $$('.lib').forEach(b=>b.classList.remove('on'));
-  $('#cHint').textContent=HINTS[t]||'';
+  updateHint();
   svg.style.cursor=t==='pan'?'grab':(t==='select'?'default':'crosshair');
   render();
 }
@@ -1178,7 +1370,7 @@ function armPlace(kind,btn){
   tool='place';draw={type:'place',kind,cur:null};
   $$('#tools .btn').forEach(b=>b.classList.remove('on'));
   $$('.lib').forEach(b=>b.classList.toggle('on',b===btn));
-  $('#cHint').textContent='Clic sulla planimetria per inserire «'+LIBMAP[kind].n+'»';
+  updateHint();
   svg.style.cursor='copy';
 }
 
@@ -1186,14 +1378,14 @@ function armPlace(kind,btn){
 function renderLib(){
   const pane=$('#pane-lib');let o='';
   for(const c of CATS){
-    o+=`<h4>${esc(c.name)}</h4><div class="libgrid">`;
+    o+=`<h4>${esc(catN(c))}</h4><div class="libgrid">`;
     for(const l of LIB.filter(x=>x.c===c.id)){
       const sc=Math.min(56/l.w,30/l.h);
-      o+=`<button class="lib" data-kind="${l.k}" title="${esc(l.n)} — ${l.w}×${l.h} cm">
+      o+=`<button class="lib${draw&&draw.type==='place'&&draw.kind===l.k?' on':''}" data-kind="${l.k}" title="${esc(libN(l))} — ${l.w}×${l.h} cm">
         <svg viewBox="0 0 64 34"><g transform="translate(${32-l.w*sc/2},${17-l.h*sc/2}) scale(${sc})">`+
         (NO_BASE.has(l.k)?'':`<rect width="${l.w}" height="${l.h}" rx="2" fill="#3a4351" stroke="#9fb0c8" stroke-width="${2/sc}"/>`)+
         shape(l.k,l.w,l.h,{f:'#3a4351',s:'#9fb0c8',sw:2/sc,r:2})+
-        `</g></svg><b>${esc(l.n)}</b></button>`;
+        `</g></svg><b>${esc(libN(l))}</b></button>`;
     }
     o+='</div>';
   }
@@ -1204,25 +1396,25 @@ function renderLayers(){
   const pane=$('#pane-layers');
   const G=(k,lbl)=>`<div class="row hoverable"><span class="lbl">${lbl}</span>
     <button class="tg ${S.show[k]?'on':''}" data-show="${k}">${S.show[k]?'👁':'—'}</button></div>`;
-  let o=`<h4>Visibilità generale</h4>`+
-    G('rooms','Stanze')+G('walls','Muri')+G('items','Oggetti')+G('dims','Quote')+G('texts','Testi')+
-    `<div class="hr"></div><h4>Etichette</h4>`+
-    G('roomNames','Nomi delle stanze')+G('areas','Superficie (m²)')+G('roomSize','Ingombro (L × H)')+G('itemNames','Nomi degli oggetti')+
-    `<div class="hr"></div><h4>Categorie di oggetti</h4>
-     <div class="row"><span class="lbl" style="font-size:11px">categoria</span>
-       <span style="color:var(--ui-dim);font-size:10px">ogg.</span><span style="color:var(--ui-dim);font-size:10px">nomi</span></div>`;
+  let o=`<h4>${tx('ly.general')}</h4>`+
+    G('rooms',tx('ly.rooms'))+G('walls',tx('ly.walls'))+G('items',tx('ly.items'))+G('dims',tx('ly.dims'))+G('texts',tx('ly.texts'))+
+    `<div class="hr"></div><h4>${tx('ly.labels')}</h4>`+
+    G('roomNames',tx('ly.roomNames'))+G('areas',tx('ly.areas'))+G('roomSize',tx('ly.roomSize'))+G('itemNames',tx('ly.itemNames'))+
+    `<div class="hr"></div><h4>${tx('ly.cats')}</h4>
+     <div class="row"><span class="lbl" style="font-size:11px">${tx('ly.cat')}</span>
+       <span style="color:var(--ui-dim);font-size:10px">${tx('ly.obj')}</span><span style="color:var(--ui-dim);font-size:10px">${tx('ly.names')}</span></div>`;
   for(const c of CATS){
     const n=S.items.filter(i=>i.cat===c.id).length;
     o+=`<div class="row hoverable"><span class="dot" style="background:${c.color}"></span>
-      <span class="lbl ${n?'strong':''}">${esc(c.name)}${n?` <span style="opacity:.6">(${n})</span>`:''}</span>
+      <span class="lbl ${n?'strong':''}">${esc(catN(c))}${n?` <span style="opacity:.6">(${n})</span>`:''}</span>
       <button class="tg ${S.catShow[c.id]!==false?'on':''}" data-cat="${c.id}">👁</button>
       <button class="tg ${S.catName[c.id]!==false?'on':''}" data-catname="${c.id}">A</button></div>`;
   }
-  o+=`<div class="hr"></div><h4>Elenco stanze</h4>`;
-  if(!S.rooms.length)o+=`<p class="hint">Nessuna stanza. Usa <b>Rett.</b>, <b>Stanza</b> oppure <b>Rileva stanze</b>.</p>`;
+  o+=`<div class="hr"></div><h4>${tx('ly.roomList')}</h4>`;
+  if(!S.rooms.length)o+=`<p class="hint">${tx('ly.noRooms')}</p>`;
   for(const r of S.rooms)
     o+=`<div class="row hoverable"><span class="dot" style="background:${roomFill(r,T())}"></span>
-      <span class="lbl ${sel.has(r.id)?'strong':''}" data-selid="${r.id}" style="cursor:pointer">${esc(r.name||'senza nome')}</span>
+      <span class="lbl ${sel.has(r.id)?'strong':''}" data-selid="${r.id}" style="cursor:pointer">${esc(r.name||tx('ly.unnamed'))}</span>
       <span style="color:var(--ui-dim);font-size:11px">${fmtA(Math.abs(polyArea(r.points)))}</span></div>`;
   pane.innerHTML=o;
   $$('[data-show]',pane).forEach(b=>b.onclick=()=>{S.show[b.dataset.show]=!S.show[b.dataset.show];commit();render();renderLayers();});
@@ -1237,7 +1429,7 @@ const rNum=(l,k,v,st=1)=>`<label class="inline">${l}<input type="number" data-k=
 const rTxt=(l,k,v)=>`<label class="inline" style="flex-direction:column;align-items:stretch;gap:2px;color:var(--ui-dim);font-size:11px">${l}<input type="text" data-k="${k}" value="${esc(v||'')}"></label>`;
 const rCol=(l,k,v,def)=>`<div class="row"><span class="lbl">${l}</span>
    <input type="color" data-k="${k}" value="${v||def||'#9aa4b2'}">
-   ${def!=null?`<button class="tg ${v?'':'on'}" data-k="${k}" data-null="1" title="Usa il colore del tema">T</button>`:''}</div>`;
+   ${def!=null?`<button class="tg ${v?'':'on'}" data-k="${k}" data-null="1" title="${tx('p.useTheme')}">T</button>`:''}</div>`;
 const rChk=(l,k,v)=>`<div class="row hoverable"><span class="lbl">${l}</span><input type="checkbox" data-k="${k}" ${v?'checked':''}></div>`;
 const rSel=(l,k,v,opts)=>`<div class="row"><span class="lbl">${l}</span><select data-k="${k}">`+
    opts.map(o=>`<option value="${o[0]}" ${o[0]===v?'selected':''}>${o[1]}</option>`).join('')+`</select></div>`;
@@ -1250,125 +1442,118 @@ function renderProps(force){
   const box=$('#props'),t=T();
   if(!ents.length){box.innerHTML=scenePanel();bindProps();return;}
   const types=new Set(ents.map(e=>e.type));
-  let o=`<h4>${ents.length===1?typeName(ents[0]):ents.length+' elementi selezionati'}</h4>`;
+  let o=`<h4>${ents.length===1?esc(typeName(ents[0])):tx('p.nSel',ents.length)}</h4>`;
 
   if(ents.length===1){
     const e=ents[0];
     if(e.type==='item'){
-      o+=rTxt('Nome','name',e.name)+
-        rSel('Categoria','cat',e.cat,CATS.map(c=>[c.id,c.name]))+
-        `<div class="hr"></div><h4>Geometria</h4><div class="grid2">`+
+      o+=rTxt(tx('p.name'),'name',e.name)+
+        rSel(tx('p.cat'),'cat',e.cat,CATS.map(c=>[c.id,esc(catN(c))]))+
+        `<div class="hr"></div><h4>${tx('p.geom')}</h4><div class="grid2">`+
         rNum('X (cm)','x',e.x)+rNum('Y (cm)','y',e.y)+
-        rNum('Larghezza','w',e.w)+rNum('Profondità','h',e.h)+
-        rNum('Rotazione °','rot',e.rot||0,5)+rNum('Raggio angoli','radius',e.radius==null?2:e.radius,1)+`</div>`+
-        `<div class="row"><span class="lbl">Specchia</span>
+        rNum(tx('p.width'),'w',e.w)+rNum(tx('p.depth'),'h',e.h)+
+        rNum(tx('p.rot'),'rot',e.rot||0,5)+rNum(tx('p.radius'),'radius',e.radius==null?2:e.radius,1)+`</div>`+
+        `<div class="row"><span class="lbl">${tx('p.mirror')}</span>
           <button class="tg ${e.fx?'on':''}" data-k="fx" data-tgl="1">↔</button>
           <button class="tg ${e.fy?'on':''}" data-k="fy" data-tgl="1">↕</button></div>`+
-        `<div class="row"><span class="lbl">Ruota di 90°</span>
+        `<div class="row"><span class="lbl">${tx('p.rot90')}</span>
           <button class="tg" data-act="rot-90">↺</button><button class="tg" data-act="rot90">↻</button></div>`;
-      if(isOpening(e))o+=`<div class="row"><span class="lbl">Aggancia al muro</span><button class="tg" data-act="snapwall">🧲</button></div>`;
-      o+=`<div class="hr"></div><h4>Aspetto</h4>`+
-        rCol('Riempimento','fill',e.fill,isOpening(e)?t.open:t.fill)+
-        rCol('Bordo','stroke',e.stroke,t.stroke)+
-        `<div class="grid2">`+rNum('Spessore bordo','strokeW',e.strokeW==null?2:e.strokeW,.5)+
-        rNum('Opacità %','opacity100',(e.opacity==null?1:e.opacity)*100,5)+`</div>`+
-        `<div class="hr"></div><h4>Etichetta</h4>`+
-        rChk('Mostra il nome','showLabel',e.showLabel!==false)+
-        `<div class="grid2">`+rNum('Dimensione','labelSize',e.labelSize||12,1)+
+      if(isOpening(e))o+=`<div class="row"><span class="lbl">${tx('p.snapWall')}</span><button class="tg" data-act="snapwall">🧲</button></div>`;
+      o+=`<div class="hr"></div><h4>${tx('p.look')}</h4>`+
+        rCol(tx('p.fill'),'fill',e.fill,isOpening(e)?t.open:t.fill)+
+        rCol(tx('p.stroke'),'stroke',e.stroke,t.stroke)+
+        `<div class="grid2">`+rNum(tx('p.strokeW'),'strokeW',e.strokeW==null?2:e.strokeW,.5)+
+        rNum(tx('p.opacity'),'opacity100',(e.opacity==null?1:e.opacity)*100,5)+`</div>`+
+        `<div class="hr"></div><h4>${tx('p.label')}</h4>`+
+        rChk(tx('p.showName'),'showLabel',e.showLabel!==false)+
+        `<div class="grid2">`+rNum(tx('p.size'),'labelSize',e.labelSize||12,1)+
         rNum('Offset X','lx',e.lx==null?0:e.lx)+rNum('Offset Y','ly',e.ly==null?0:e.ly)+`</div>`+
-        rCol('Colore testo','labelColor',e.labelColor,t.ink)+
-        `<p class="hint">Trascina il nome sulla planimetria per posizionarlo.
-          <a href="#" data-act="resetlabel" style="color:var(--acc)">Ripristina posizione</a></p>`;
+        rCol(tx('p.textColor'),'labelColor',e.labelColor,t.ink)+
+        `<p class="hint">${tx('p.dragName')}
+          <a href="#" data-act="resetlabel" style="color:var(--acc)">${tx('p.resetLabel')}</a></p>`;
     }
     if(e.type==='wall'){
       const L=dist([e.x1,e.y1],[e.x2,e.y2]);
       const ang=Math.atan2(e.y2-e.y1,e.x2-e.x1)/DEG;
-      o+=`<div class="grid2">`+rNum('X inizio','x1',e.x1)+rNum('Y inizio','y1',e.y1)+
-        rNum('X fine','x2',e.x2)+rNum('Y fine','y2',e.y2)+
-        rNum('Lunghezza','len',L)+rNum('Angolo °','ang',ang,1)+
-        rNum('Spessore','thickness',e.thickness||10,1)+`</div>`+
-        `<div class="hr"></div>`+rCol('Colore','color',e.color,t.wall)+
-        `<p class="hint">Trascina i cerchietti alle estremità per allungare o ruotare il muro.
-        Le stanze con riempimento «legato ai muri» seguono questo colore.</p>`;
+      o+=`<div class="grid2">`+rNum(tx('p.x1'),'x1',e.x1)+rNum(tx('p.y1'),'y1',e.y1)+
+        rNum(tx('p.x2'),'x2',e.x2)+rNum(tx('p.y2'),'y2',e.y2)+
+        rNum(tx('p.length'),'len',L)+rNum(tx('p.angle'),'ang',ang,1)+
+        rNum(tx('p.thickness'),'thickness',e.thickness||10,1)+`</div>`+
+        `<div class="hr"></div>`+rCol(tx('p.color'),'color',e.color,t.wall)+
+        `<p class="hint">${tx('p.wallHint')}</p>`;
     }
     if(e.type==='room'){
       const A=Math.abs(polyArea(e.points)),b=bboxOf(e);
-      o+=rTxt('Nome','name',e.name)+
-        `<div class="row"><span class="lbl">Superficie</span><b>${fmtA(A)}</b></div>`+
-        `<div class="row"><span class="lbl">Ingombro</span><b>${fmtM(b.X-b.x)} × ${fmtM(b.Y-b.y)}</b></div>`+
-        `<div class="row"><span class="lbl">Vertici</span><b>${e.points.length}</b></div>`+
-        `<div class="hr"></div><h4>Aspetto</h4>`+
-        rSel('Riempimento','fillMode',e.fillMode||'theme',[['theme','Colore del tema'],['wall','Legato ai muri'],['custom','Personalizzato']])+
-        (e.fillMode==='custom'?rCol('Colore','fill',e.fill,null):
-          `<div class="row"><span class="lbl">Anteprima</span><span class="dot" style="width:22px;height:22px;background:${roomFill(e,t)};border:1px solid var(--ui-line)"></span></div>`)+
-        `<div class="grid2">`+rNum('Opacità %','opacity100',(e.opacity==null?1:e.opacity)*100,5)+
-        rNum('Bordo px','strokeW',e.strokeW||0,.5)+`</div>`+
-        (e.strokeW>0?rCol('Colore bordo','stroke',e.stroke==='none'?null:e.stroke,t.wall):'')+
-        `<div class="hr"></div><h4>Etichetta</h4>`+
-        rChk('Nascondi il nome','hideName',!!e.hideName)+
-        `<div class="grid2">`+rNum('Dimensione','labelSize',e.labelSize||20,1)+
+      o+=rTxt(tx('p.name'),'name',e.name)+
+        `<div class="row"><span class="lbl">${tx('p.area')}</span><b>${fmtA(A)}</b></div>`+
+        `<div class="row"><span class="lbl">${tx('p.bbox')}</span><b>${fmtM(b.X-b.x)} × ${fmtM(b.Y-b.y)}</b></div>`+
+        `<div class="row"><span class="lbl">${tx('p.vertices')}</span><b>${e.points.length}</b></div>`+
+        `<div class="hr"></div><h4>${tx('p.look')}</h4>`+
+        rSel(tx('p.fill'),'fillMode',e.fillMode||'theme',[['theme',tx('p.fillTheme')],['wall',tx('p.fillWall')],['custom',tx('p.fillCustom')]])+
+        (e.fillMode==='custom'?rCol(tx('p.color'),'fill',e.fill,null):
+          `<div class="row"><span class="lbl">${tx('p.preview')}</span><span class="dot" style="width:22px;height:22px;background:${roomFill(e,t)};border:1px solid var(--ui-line)"></span></div>`)+
+        `<div class="grid2">`+rNum(tx('p.opacity'),'opacity100',(e.opacity==null?1:e.opacity)*100,5)+
+        rNum(tx('p.borderPx'),'strokeW',e.strokeW||0,.5)+`</div>`+
+        (e.strokeW>0?rCol(tx('p.borderColor'),'stroke',e.stroke==='none'?null:e.stroke,t.wall):'')+
+        `<div class="hr"></div><h4>${tx('p.label')}</h4>`+
+        rChk(tx('p.hideName'),'hideName',!!e.hideName)+
+        `<div class="grid2">`+rNum(tx('p.size'),'labelSize',e.labelSize||20,1)+
         rNum('Offset X','lx',e.lx||0)+rNum('Offset Y','ly',e.ly||0)+`</div>`+
-        rCol('Colore testo','labelColor',e.labelColor,t.ink)+
-        `<div class="hr"></div><h4>Forma</h4>
-         <div class="row"><span class="lbl">Aggiorna dai muri</span><button class="tg" data-act="refit">⌂</button></div>
-         <div class="row"><span class="lbl">Rendi rettangolare</span><button class="tg" data-act="rectify">▢</button></div>
-         <p class="hint">Doppio clic su un lato = nuovo vertice · <kbd>Alt</kbd>+clic su un vertice = elimina ·
-         trascina i quadratini viola per scalare tutta la stanza.</p>`;
+        rCol(tx('p.textColor'),'labelColor',e.labelColor,t.ink)+
+        `<div class="hr"></div><h4>${tx('p.shape')}</h4>
+         <div class="row"><span class="lbl">${tx('p.refit')}</span><button class="tg" data-act="refit">⌂</button></div>
+         <div class="row"><span class="lbl">${tx('p.rectify')}</span><button class="tg" data-act="rectify">▢</button></div>
+         <p class="hint">${tx('p.roomHint')}</p>`;
     }
     if(e.type==='dim'){
-      o+=`<div class="grid2">`+rNum('X inizio','x1',e.x1)+rNum('Y inizio','y1',e.y1)+
-        rNum('X fine','x2',e.x2)+rNum('Y fine','y2',e.y2)+
-        rNum('Distanza linea','off',e.off||0)+rNum('Testo','size',e.size||18,1)+`</div>`+
-        rCol('Colore','color',e.color,t.ink)+
-        `<div class="row"><span class="lbl">Lunghezza misurata</span><b>${fmtM(dist([e.x1,e.y1],[e.x2,e.y2]))}</b></div>`;
+      o+=`<div class="grid2">`+rNum(tx('p.x1'),'x1',e.x1)+rNum(tx('p.y1'),'y1',e.y1)+
+        rNum(tx('p.x2'),'x2',e.x2)+rNum(tx('p.y2'),'y2',e.y2)+
+        rNum(tx('p.lineDist'),'off',e.off||0)+rNum(tx('p.textSize'),'size',e.size||18,1)+`</div>`+
+        rCol(tx('p.color'),'color',e.color,t.ink)+
+        `<div class="row"><span class="lbl">${tx('p.measured')}</span><b>${fmtM(dist([e.x1,e.y1],[e.x2,e.y2]))}</b></div>`;
     }
     if(e.type==='text'){
-      o+=rTxt('Testo','text',e.text)+`<div class="grid2">`+
-        rNum('X','x',e.x)+rNum('Y','y',e.y)+rNum('Dimensione','size',e.size||26,1)+rNum('Rotazione °','rot',e.rot||0,5)+`</div>`+
-        rChk('Grassetto','bold',!!e.bold)+rCol('Colore','color',e.color,t.ink)+
-        rSel('Allineamento','anchor',e.anchor||'middle',[['start','Sinistra'],['middle','Centro'],['end','Destra']]);
+      o+=rTxt(tx('p.text'),'text',e.text)+`<div class="grid2">`+
+        rNum('X','x',e.x)+rNum('Y','y',e.y)+rNum(tx('p.size'),'size',e.size||26,1)+rNum(tx('p.rot'),'rot',e.rot||0,5)+`</div>`+
+        rChk(tx('p.bold'),'bold',!!e.bold)+rCol(tx('p.color'),'color',e.color,t.ink)+
+        rSel(tx('p.align'),'anchor',e.anchor||'middle',[['start',tx('p.left')],['middle',tx('p.center')],['end',tx('p.right')]]);
     }
   } else {
-    o+=`<p class="hint">Modifiche applicate a tutti gli elementi compatibili.</p>`;
-    if(types.has('item')||types.has('room'))o+=rCol('Riempimento','fill',null,null);
-    if(types.has('item'))o+=rCol('Bordo','stroke',null,null)+`<div class="grid2">`+rNum('Raggio angoli','radius',null,1)+rNum('Rotazione °','rot',null,5)+`</div>`;
-    if(types.has('wall'))o+=`<div class="grid2">`+rNum('Spessore muro','thickness',null,1)+`</div>`+rCol('Colore muro','color',null,null);
+    o+=`<p class="hint">${tx('p.multiHint')}</p>`;
+    if(types.has('item')||types.has('room'))o+=rCol(tx('p.fill'),'fill',null,null);
+    if(types.has('item'))o+=rCol(tx('p.stroke'),'stroke',null,null)+`<div class="grid2">`+rNum(tx('p.radius'),'radius',null,1)+rNum(tx('p.rot'),'rot',null,5)+`</div>`;
+    if(types.has('wall'))o+=`<div class="grid2">`+rNum(tx('p.wallThick'),'thickness',null,1)+`</div>`+rCol(tx('p.wallColor'),'color',null,null);
     o+=`<div class="hr"></div>
-      <div class="row"><span class="lbl">Allinea orizzontale</span>
+      <div class="row"><span class="lbl">${tx('p.alignH')}</span>
         <button class="tg" data-act="al-l">⇤</button><button class="tg" data-act="al-c">⇔</button><button class="tg" data-act="al-r">⇥</button></div>
-      <div class="row"><span class="lbl">Allinea verticale</span>
+      <div class="row"><span class="lbl">${tx('p.alignV')}</span>
         <button class="tg" data-act="al-t">⇧</button><button class="tg" data-act="al-m">⇕</button><button class="tg" data-act="al-b">⇩</button></div>`;
   }
   o+=`<div class="hr"></div>
-    <div class="row"><span class="lbl">Ordine</span>
-      <button class="tg" data-act="front" title="Porta in primo piano">⤒</button>
-      <button class="tg" data-act="back" title="Porta in fondo">⤓</button></div>
-    <div class="row"><span class="lbl">Azioni</span>
-      <button class="tg" data-act="dup" title="Duplica (Ctrl+D)">⧉</button>
-      <button class="tg" data-act="del" title="Elimina (Canc)" style="color:var(--danger)">🗑</button></div>`;
+    <div class="row"><span class="lbl">${tx('p.order')}</span>
+      <button class="tg" data-act="front" title="${tx('p.front')}">⤒</button>
+      <button class="tg" data-act="back" title="${tx('p.back')}">⤓</button></div>
+    <div class="row"><span class="lbl">${tx('p.actions')}</span>
+      <button class="tg" data-act="dup" title="${tx('p.dup')}">⧉</button>
+      <button class="tg" data-act="del" title="${tx('p.del')}" style="color:var(--danger)">🗑</button></div>`;
   box.innerHTML=o;bindProps();
 }
-function typeName(e){return {wall:'Muro',room:'Stanza',item:e.name||'Oggetto',dim:'Quota',text:'Testo'}[e.type];}
+function typeName(e){return e.type==='item'?(e.name||tx('ty.item')):tx('ty.'+e.type);}
 function scenePanel(){
   const t=T();
-  return `<h4>Progetto</h4>`+rTxt('Nome','projname',S.name)+
-   `<div class="hr"></div><h4>Riepilogo</h4>
-    <div class="row"><span class="lbl">Stanze</span><b>${S.rooms.length}</b></div>
-    <div class="row"><span class="lbl">Superficie totale</span><b>${fmtA(S.rooms.reduce((s,r)=>s+Math.abs(polyArea(r.points)),0))}</b></div>
-    <div class="row"><span class="lbl">Muri</span><b>${S.walls.length}</b></div>
-    <div class="row"><span class="lbl">Oggetti</span><b>${S.items.length}</b></div>
-    <div class="hr"></div><h4>Colori del tema «${S.theme}»</h4>
-    <div class="row"><span class="lbl">Sfondo</span><span class="dot sw" style="background:${t.bg}"></span></div>
-    <div class="row"><span class="lbl">Muri</span><span class="dot sw" style="background:${t.wall}"></span></div>
-    <div class="row"><span class="lbl">Stanze</span><span class="dot sw" style="background:${t.room}"></span></div>
-    <div class="row"><span class="lbl">Testi e quote</span><span class="dot sw" style="background:${t.ink}"></span></div>
+  return `<h4>${tx('sc.project')}</h4>`+rTxt(tx('p.name'),'projname',S.name)+
+   `<div class="hr"></div><h4>${tx('sc.summary')}</h4>
+    <div class="row"><span class="lbl">${tx('ly.rooms')}</span><b>${S.rooms.length}</b></div>
+    <div class="row"><span class="lbl">${tx('sc.totalArea')}</span><b>${fmtA(S.rooms.reduce((s,r)=>s+Math.abs(polyArea(r.points)),0))}</b></div>
+    <div class="row"><span class="lbl">${tx('ly.walls')}</span><b>${S.walls.length}</b></div>
+    <div class="row"><span class="lbl">${tx('ly.items')}</span><b>${S.items.length}</b></div>
+    <div class="hr"></div><h4>${tx('sc.themeColors',STR['th.'+S.theme]?tx('th.'+S.theme):esc(S.theme))}</h4>
+    <div class="row"><span class="lbl">${tx('ex.bg')}</span><span class="dot sw" style="background:${t.bg}"></span></div>
+    <div class="row"><span class="lbl">${tx('ly.walls')}</span><span class="dot sw" style="background:${t.wall}"></span></div>
+    <div class="row"><span class="lbl">${tx('ly.rooms')}</span><span class="dot sw" style="background:${t.room}"></span></div>
+    <div class="row"><span class="lbl">${tx('sc.ink')}</span><span class="dot sw" style="background:${t.ink}"></span></div>
     <div class="hr"></div>
-    <p class="hint">Seleziona un elemento per modificarne colori, misure e nome.<br><br>
-    <b>Suggerimenti</b><br>
-    • <b>Rileva stanze</b> ricava automaticamente i pavimenti da tutti i muri chiusi.<br>
-    • Con il riempimento «legato ai muri» il colore della stanza segue quello del muro che la delimita.<br>
-    • Trascina i nomi (stanze e oggetti) per spostarli liberamente.<br>
-    • Nella scheda <b>Livelli</b> puoi nascondere oggetti e nomi per categoria.</p>`;
+    <p class="hint">${tx('sc.tips')}</p>`;
 }
 function bindProps(){
   const box=$('#props');
@@ -1483,7 +1668,7 @@ addEventListener('keydown',e=>{
   if(c&&e.key.toLowerCase()==='z'){e.preventDefault();e.shiftKey?redo():undo();return;}
   if(c&&e.key.toLowerCase()==='y'){e.preventDefault();redo();return;}
   if(c&&e.key.toLowerCase()==='d'){e.preventDefault();duplicate();return;}
-  if(c&&e.key.toLowerCase()==='c'){clipboard=selEnts().map(x=>JSON.parse(JSON.stringify(x)));toast(clipboard.length+' copiati');return;}
+  if(c&&e.key.toLowerCase()==='c'){clipboard=selEnts().map(x=>JSON.parse(JSON.stringify(x)));toast(tx('m.copied',clipboard.length));return;}
   if(c&&e.key.toLowerCase()==='v'){
     if(!clipboard.length)return;const ns=[];
     for(const o of clipboard){const cc=JSON.parse(JSON.stringify(o));cc.id=uid(cc.type[0]);
@@ -1516,7 +1701,7 @@ addEventListener('keydown',e=>{
   if(map[k]){setTool(map[k]);return;}
   if(k==='f'){fit();return;}
   if(k==='g'){S.grid.show=!S.grid.show;syncTopbar();commit();render();return;}
-  if(k==='s'){S.grid.snap=!S.grid.snap;syncTopbar();commit();toast('Aggancio '+(S.grid.snap?'attivo':'disattivo'));return;}
+  if(k==='s'){S.grid.snap=!S.grid.snap;syncTopbar();commit();toast(tx('m.snap',S.grid.snap));return;}
   if(k==='+'||k==='='){zoomAt(svg.clientWidth/2,svg.clientHeight/2,1.2);render();}
   if(k==='-'){zoomAt(svg.clientWidth/2,svg.clientHeight/2,1/1.2);render();}
 });
@@ -1564,7 +1749,7 @@ function buildSVG(opt){
       <path d="M 0 0 L 10 5 L 0 10 z" fill="${t.ink}"/></marker></defs>`;
   return {svg:`<?xml version="1.0" encoding="UTF-8" standalone="no"?>\n`+
     `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" `+
-    `width="${w}" height="${h}" viewBox="${x} ${y} ${w} ${h}">\n<title>${esc(S.name||'Planimetria')}</title>\n`+
+    `width="${w}" height="${h}" viewBox="${x} ${y} ${w} ${h}">\n<title>${esc(S.name||tx('def.plan'))}</title>\n`+
     dd+'\n'+inner+'\n</svg>',w,h};
 }
 function download(blob,name){
@@ -1574,46 +1759,46 @@ function download(blob,name){
   setTimeout(()=>{URL.revokeObjectURL(url);a.remove();},1500);
 }
 function fileName(ext){
-  const n=(S.name||'planimetria').replace(/[^\w\sà-ù-]/gi,'').trim().replace(/\s+/g,'-').toLowerCase()||'planimetria';
+  const n=(S.name||tx('def.plan')).replace(/[^\w\sà-ù-]/gi,'').trim().replace(/\s+/g,'-').toLowerCase()||'planiminator';
   const d=new Date(),p=v=>String(v).padStart(2,'0');
   return `${n}-${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}-${p(d.getHours())}${p(d.getMinutes())}.${ext}`;
 }
 function exportSVG(opt){
   const {svg:str}=buildSVG(opt);
   download(new Blob([str],{type:'image/svg+xml;charset=utf-8'}),fileName('svg'));
-  toast('SVG esportato');
+  toast(tx('m.svgDone'));
 }
 function exportPNG(opt){
   const {svg:str,w,h}=buildSVG(opt);
   const sc=opt.scale, W=Math.max(1,Math.round(w*sc)), H=Math.max(1,Math.round(h*sc));
-  if(W*H>80e6){toast('Immagine troppo grande: riduci la risoluzione');return;}
+  if(W*H>80e6){toast(tx('m.tooBig'));return;}
   const img=new Image();
   img.onload=()=>{
     const cv=document.createElement('canvas');cv.width=W;cv.height=H;
     const ctx=cv.getContext('2d');
     ctx.drawImage(img,0,0,W,H);
-    const done=blob=>{download(blob,fileName('png'));toast(`PNG esportato — ${W}×${H} px`);};
+    const done=blob=>{download(blob,fileName('png'));toast(tx('m.pngDone',W,H));};
     try{ cv.toBlob(b=>b?done(b):fallback(),'image/png'); }catch(err){ fallback(); }
     function fallback(){
       try{const d=cv.toDataURL('image/png');const bin=atob(d.split(',')[1]);
         const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
         done(new Blob([u],{type:'image/png'}));}
-      catch(e2){toast('Esportazione PNG non riuscita: usa il formato SVG');}
+      catch(e2){toast(tx('m.pngFail'));}
     }
   };
-  img.onerror=()=>toast('Errore nella conversione: prova con il formato SVG');
+  img.onerror=()=>toast(tx('m.convErr'));
   img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(str);
 }
 function openExport(){
   const b=contentBounds($('#exOnlyVis').checked),m=num($('#exMargin').value,40),sc=num($('#exScale').value,2);
-  $('#exInfo').textContent=`Area: ${fmtM(b.w+2*m)} × ${fmtM(b.h+2*m)} — PNG risultante ${Math.round((b.w+2*m)*sc)} × ${Math.round((b.h+2*m)*sc)} px`;
+  $('#exInfo').textContent=tx('ex.info',fmtM(b.w+2*m),fmtM(b.h+2*m),Math.round((b.w+2*m)*sc),Math.round((b.h+2*m)*sc));
   $('#mExport').classList.remove('hidden');
 }
 
 /* ------------------------------ salva / apri ------------------------------ */
 function saveJSON(){
   download(new Blob([JSON.stringify(S,null,1)],{type:'application/json'}),fileName('json'));
-  toast('Progetto salvato');
+  toast(tx('m.saved'));
 }
 function loadScene(o,msg){
   const base=newScene();
@@ -1622,13 +1807,15 @@ function loadScene(o,msg){
   S.show=Object.assign(base.show,o.show||{});
   S.catShow=Object.assign(base.catShow,o.catShow||{});
   S.catName=Object.assign(base.catName,o.catName||{});
+  // un progetto creato in un'altra lingua: i nomi rimasti predefiniti passano alla lingua attiva
+  LANGS.forEach((l,i)=>{if(i!==LI)relabelDefaults(i,LI);});
   sel=new Set();hist=[];hi=-1;index();commit();afterLoad();fit();
   if(msg)toast(msg);
 }
 $('#fileIn').onchange=ev=>{
   const f=ev.target.files[0];if(!f)return;
   const r=new FileReader();
-  r.onload=()=>{try{loadScene(JSON.parse(r.result),'Progetto caricato');}catch(e){toast('File non valido');}};
+  r.onload=()=>{try{loadScene(JSON.parse(r.result),tx('m.loaded'));}catch(e){toast(tx('m.badFile'));}};
   r.readAsText(f);ev.target.value='';
 };
 
@@ -1654,8 +1841,9 @@ $('#bDetect').onclick=()=>detectRooms(false);
 $('#bZoomIn').onclick=()=>{zoomAt(svg.clientWidth/2,svg.clientHeight/2,1.25);render();};
 $('#bZoomOut').onclick=()=>{zoomAt(svg.clientWidth/2,svg.clientHeight/2,1/1.25);render();};
 $('#bFit').onclick=fit;
-$('#bNew').onclick=()=>{if(confirm('Creare un nuovo progetto vuoto? Le modifiche non salvate andranno perse.'))loadScene(newScene(),'Nuovo progetto');};
-$('#bDemo').onclick=()=>{if(confirm('Caricare la planimetria di esempio? Il lavoro attuale verrà sostituito.'))loadScene(demoScene(),'Esempio caricato');};
+$('#bNew').onclick=()=>{if(confirm(tx('q.new')))loadScene(newScene(),tx('m.newDone'));};
+$('#bDemo').onclick=()=>{if(confirm(tx('q.demo')))loadScene(demoScene(),tx('m.demoDone'));};
+$('#lang').onchange=e=>setLang(e.target.value);
 $('#bSave').onclick=saveJSON;
 $('#bOpen').onclick=()=>$('#fileIn').click();
 $('#bExport').onclick=openExport;
@@ -1683,31 +1871,31 @@ svg.addEventListener('pointerdown',e=>{
   const h=e.target.closest('[data-h]');if(!h)return;
   const n=h.getAttribute('data-h');if(n[0]!=='v')return;
   const r=selEnts()[0];if(!r||r.type!=='room'||r.points.length<=3)return;
-  r.points.splice(+n.slice(1),1);drag=null;commit();render();toast('Vertice eliminato');
+  r.points.splice(+n.slice(1),1);drag=null;commit();render();toast(tx('m.vDeleted'));
   e.stopPropagation();
 },true);
 
 /* ------------------------------ scena demo -------------------------------- */
 function demoScene(){
-  const sc=newScene();sc.name='Appartamento — piano terra';
+  const sc=newScene();sc.name=tx('def.demoName');
   const W=(x1,y1,x2,y2,t)=>sc.walls.push({id:uid('w'),type:'wall',x1,y1,x2,y2,thickness:t});
   W(0,0,1000,0,30);W(1000,0,1000,800,30);W(1000,800,0,800,30);W(0,800,0,0,30);   // perimetro
   W(400,0,400,800,10);W(0,460,400,460,10);                                        // zona giorno
   W(540,0,540,800,10);W(540,360,1000,360,10);W(540,560,1000,560,10);              // zona notte
   const R=(name,x,y,X,Y)=>sc.rooms.push({id:uid('r'),type:'room',name,points:[[x,y],[X,y],[X,Y],[x,Y]],
     fillMode:'wall',opacity:1,fill:null,stroke:'none',strokeW:0,lx:0,ly:0,labelSize:22});
-  R('Soggiorno',15,15,395,455);
-  R('Cucina',15,465,395,785);
-  R('Corridoio',405,15,535,785);
-  R('Camera matrimoniale',545,15,985,355);
-  R('Bagno',545,365,985,555);
-  R('Cameretta',545,565,985,785);
+  R(tx('def.living'),15,15,395,455);
+  R(tx('def.kitchen'),15,465,395,785);
+  R(tx('def.hall'),405,15,535,785);
+  R(tx('def.master'),545,15,985,355);
+  R(tx('def.bath'),545,365,985,555);
+  R(tx('def.kids'),545,565,985,785);
   const I=(k,cx,cy,rot,ov)=>{const l=LIBMAP[k];
-    sc.items.push(Object.assign({id:uid('i'),type:'item',kind:k,cat:l.c,name:l.n,
+    sc.items.push(Object.assign({id:uid('i'),type:'item',kind:k,cat:l.c,name:libN(l),
       x:rnd(cx-l.w/2,1),y:rnd(cy-l.h/2,1),w:l.w,h:l.h,rot:rot||0,fill:null,stroke:null,
       strokeW:2,radius:2,showLabel:true,lx:null,ly:null,labelSize:12},ov||{}));};
   // aperture
-  I('door',470,0,0,{h:30,name:'Ingresso'});
+  I('door',470,0,0,{h:30,name:tx('def.entrance')});
   I('door',400,120,90,{h:10});I('door',400,620,90,{h:10});
   I('door',540,180,90,{h:10});I('door',540,460,90,{h:10,w:75});I('door',540,680,90,{h:10});
   I('window',200,0,0,{w:160,h:30});I('window',0,235,90,{w:150,h:30});I('window',0,620,90,{w:120,h:30});
@@ -1733,8 +1921,47 @@ function demoScene(){
   // quote e titolo
   sc.dims.push({id:uid('d'),type:'dim',x1:0,y1:0,x2:1000,y2:0,off:-70,size:20,sw:1.4});
   sc.dims.push({id:uid('d'),type:'dim',x1:1000,y1:0,x2:1000,y2:800,off:-70,size:20,sw:1.4});
-  sc.texts.push({id:uid('t'),type:'text',x:500,y:-130,text:'APPARTAMENTO — PIANO TERRA',size:38,bold:true,rot:0,anchor:'middle'});
+  sc.texts.push({id:uid('t'),type:'text',x:500,y:-130,text:tx('def.demoTitle'),size:38,bold:true,rot:0,anchor:'middle'});
   return sc;
+}
+
+/* ----------------------------- cambio di lingua ---------------------------- */
+// Traduce nel progetto i nomi rimasti quelli predefiniti (oggetti della libreria, stanze
+// «Stanza N», appartamento di esempio). I nomi scritti dall'utente restano com'erano.
+function relabelDefaults(from,to){
+  const map=new Map(),add=p=>{if(typeof p[from]==='string'&&typeof p[to]==='string')map.set(p[from],p[to]);};
+  LIB.forEach(l=>add(l.n));
+  for(const k in STR)if(k.startsWith('def.'))add(STR[k]);
+  const roomRe=new RegExp('^'+STR['def.room'][from]+' (\\d+)$');
+  const swap=s=>{
+    if(map.has(s))return map.get(s);
+    const m=roomRe.exec(s);return m?STR['def.room'][to]+' '+m[1]:s;
+  };
+  let n=0;
+  const fix=(o,k)=>{if(typeof o[k]!=='string')return;const v=swap(o[k]);if(v!==o[k]){o[k]=v;n++;}};
+  fix(S,'name');S.rooms.forEach(r=>fix(r,'name'));S.items.forEach(i=>fix(i,'name'));S.texts.forEach(x=>fix(x,'text'));
+  return n;
+}
+// Aggiorna tutti i testi della pagina nella lingua attiva
+function applyLang(){
+  document.documentElement.lang=LANG;
+  document.title=tx('doc.title');
+  const md=$('meta[name="description"]');if(md)md.setAttribute('content',tx('doc.desc'));
+  $$('[data-i18n]').forEach(el=>el.textContent=tx(el.dataset.i18n));
+  $$('[data-i18n-html]').forEach(el=>el.innerHTML=tx(el.dataset.i18nHtml));
+  $$('[data-i18n-title]').forEach(el=>el.title=tx(el.dataset.i18nTitle));
+  $('#helpKeys').innerHTML=tx('help.rows').map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+  $('#lang').value=LANG;
+  renderLib();renderLayers();renderProps(true);render();updateHint();
+}
+function setLang(l){
+  if(!LANGS.includes(l)||l===LANG)return;
+  const from=LI;LANG=l;LI=LANGS.indexOf(l);
+  try{localStorage.setItem(LANG_KEY,l);}catch(e){}
+  // un ?lang= nell'indirizzo vincerebbe sulla scelta fatta qui: lo aggiorno
+  try{const u=new URL(location.href);if(u.searchParams.has('lang')){u.searchParams.set('lang',l);history.replaceState(null,'',u);}}catch(e){}
+  if(relabelDefaults(from,LI))commit();
+  applyLang();
 }
 
 /* ---------------------------------- avvio --------------------------------- */
@@ -1745,9 +1972,9 @@ function boot(){
     if(raw){const o=JSON.parse(raw);if(o&&(o.walls?.length||o.rooms?.length||o.items?.length)){loadScene(o);restored=true;}}
   }catch(e){}
   if(!restored)loadScene(demoScene());
-  renderLib();renderLayers();setTool('select');
+  applyLang();setTool('select');
   setTimeout(fit,60);
-  if(restored)toast('Progetto precedente ripristinato');
+  if(restored)toast(tx('m.restored'));
 }
 boot();
 </script>
